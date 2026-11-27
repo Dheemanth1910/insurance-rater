@@ -17,7 +17,8 @@
     "@supabase/supabase-js": "^2.119.2",
     "dotenv": "^16.6.1",
     "express": "^5.3.0",
-    "multer": "^2.5.0"
+    "multer": "^2.5.0",
+    "pdfjs-dist": "^6.5.438"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
